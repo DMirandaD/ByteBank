@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="01-ByteBank/01-ByteBank.csproj" Id="5173f555-b414-4de8-88c3-da17d0514884" />
-  <Project Path="02-BitBank/02-BitBank.csproj" Id="6b503b91-2b1c-4b1a-b878-2f9f9cd59789" />
-  <Project Path="03-BiteBank/03-BiteBank.csproj" Id="ca42d368-f4d7-4918-9d69-ddbed17ead2a" />
-  <Project Path="04-BiteBank/04-BiteBank.csproj" Id="e6edf265-a0d7-4807-8427-acd439752830" />
+  <Project Path="02-BitBank/02-ByteBank.csproj" Id="6b503b91-2b1c-4b1a-b878-2f9f9cd59789" />
+  <Project Path="03-BiteBank/03-ByteBank.csproj" Id="ca42d368-f4d7-4918-9d69-ddbed17ead2a" />
+  <Project Path="04-BiteBank/04-ByteBank.csproj" Id="e6edf265-a0d7-4807-8427-acd439752830" />
+  <Project Path="05-Bytebank/05-ByteBank.csproj" Id="88f355a4-41a9-49c0-b167-bce1f8825e51" />
 </Solution>

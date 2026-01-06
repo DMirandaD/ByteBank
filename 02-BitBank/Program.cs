@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace _02_BitBank
+namespace _02_ByteBank
 {
     internal class Program
     {
